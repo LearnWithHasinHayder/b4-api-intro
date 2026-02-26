@@ -1,0 +1,23 @@
+
+
+products
+orders?status=pending
+invoices
+
+/api/products = GET = return all products
+/api/products = POST = create a product 
+
+/api/products?category=electronics&inStock=true = GET = filter products
+
+/api/products/<id> = GET = return single product 
+/api/products/<id> = PUT / PATCH = update this product
+/api/products/<id> = DELETE = delete this product
+
+PUT = update the complete resource 
+PATCH = update partian data of a resource
+
+DELETE = delete a single record
+
+
+
+HTTP VERB = GET, POST, PUT, PATCH, DELETE
